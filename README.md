@@ -17,7 +17,7 @@ A modern, fully responsive personal portfolio website built with pure HTML, CSS,
 - **Portfolio Filter** — filter projects by category (Web App, UI/UX, API)
 - **Mobile Hamburger Menu** — slide-in navigation for small screens
 - **Active Nav Highlight** — navbar updates automatically on scroll
-- **Contact Form** — with animated success feedback
+- **Contact Form** — with validated email drafts (opens the visitor’s email app)
 - **Back to Top Button** — appears after scrolling down
 - **Custom Scrollbar** — styled to match the theme
 
@@ -29,6 +29,8 @@ A modern, fully responsive personal portfolio website built with pure HTML, CSS,
 Website Portfolio/
 ├── index.html       # Main HTML file
 ├── style.css        # All styles and responsive breakpoints
+├── index.js         # Interactive behavior
+├── cv.html          # Printable CV
 └── README.md        # Project documentation
 ```
 
@@ -54,7 +56,7 @@ Website Portfolio/
 | **About** | Personal info, skill progress bars, and downloadable CV |
 | **Services** | 6 professional service cards with hover effects |
 | **Portfolio** | 6 project cards with filter functionality and SVG previews |
-| **Contact** | Contact info + working message form |
+| **Contact** | Contact info + email draft form |
 | **Footer** | Logo, copyright, and social media links |
 
 ---
